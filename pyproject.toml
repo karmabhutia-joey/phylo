@@ -1,0 +1,17 @@
+[project]
+name = "phylo"
+version = "0.1.0"
+description = "Contract phylogenetics: recover which contract was copied from which, and where each clause variant came from."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.scripts]
+phylo = "phylo.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["phylo"]

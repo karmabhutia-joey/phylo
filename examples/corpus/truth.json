@@ -1,0 +1,63 @@
+{
+  "root": "deal_341",
+  "parents": {
+    "deal_341": null,
+    "deal_410": "deal_341",
+    "deal_205": "deal_341",
+    "deal_838": "deal_205",
+    "deal_505": "deal_838",
+    "deal_590": "deal_838",
+    "deal_258": "deal_410",
+    "deal_192": "deal_258",
+    "deal_168": "deal_838",
+    "deal_120": "deal_341",
+    "deal_511": "deal_590",
+    "deal_662": "deal_120"
+  },
+  "edits": {
+    "deal_341": [
+      "original template"
+    ],
+    "deal_410": [
+      "clause 13: 'shall' -> 'will'"
+    ],
+    "deal_205": [
+      "added 'Dispute Resolution'",
+      "clause 12: 'shall' -> 'will'"
+    ],
+    "deal_838": [
+      "added 'Step-In Rights'",
+      "clause 10: 'the property of Client' -> 'the property of Consultant, licensed to Client'"
+    ],
+    "deal_505": [
+      "clause 14: 'professional' -> 'diligent and professional'",
+      "number in clause 2: 30 -> 5"
+    ],
+    "deal_590": [
+      "swapped clauses 16 and 17",
+      "added 'Audit'",
+      "number in clause 7: 10 -> 30"
+    ],
+    "deal_258": [
+      "clause 10: 'Neither party's' -> 'Consultant's'",
+      "removed 'Fees'"
+    ],
+    "deal_192": [
+      "added 'Dispute Resolution'"
+    ],
+    "deal_168": [
+      "number in clause 6: 15 -> 90"
+    ],
+    "deal_120": [
+      "clause 2: 'within' -> 'no later than'"
+    ],
+    "deal_511": [
+      "swapped clauses 14 and 15"
+    ],
+    "deal_662": [
+      "added 'Dispute Resolution'",
+      "removed 'Warranty'",
+      "number in clause 7: 30 -> 45"
+    ]
+  }
+}
